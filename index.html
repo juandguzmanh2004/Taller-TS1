@@ -5,24 +5,40 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Series</title>
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        #series-body tr:hover {
+            background-color: #d6e4f7 !important;
+            transition: background-color 0.2s;
+        }
+
+        #series-body tr.selected {
+            background-color: #b8d4f0 !important;
+            font-weight: bold;
+        }
+    </style>
 </head>
 <body>
     <div class="container mt-4">
         <h1 class="mb-4">TV Series</h1>
 
-        <table class="table table-striped">
-            <thead class="thead-dark">
-                <tr>
-                    <th>#</th>
-                    <th>Name</th>
-                    <th>Channel</th>
-                    <th>Seasons</th>
-                </tr>
-            </thead>
-            <tbody id="series-body"></tbody>
-        </table>
+        <div class="row">
+            <div class="col-md-7">
+                <table class="table table-striped">
+                    <thead class="thead-dark">
+                        <tr>
+                            <th>#</th>
+                            <th>Name</th>
+                            <th>Channel</th>
+                            <th>Seasons</th>
+                        </tr>
+                    </thead>
+                    <tbody id="series-body"></tbody>
+                </table>
+                <p id="average"></p>
+            </div>
 
-        <p id="average"></p>
+            <div class="col-md-5" id="serie-detail"></div>
+        </div>
     </div>
 
     <script type="module" src="./dist/main.js"></script>

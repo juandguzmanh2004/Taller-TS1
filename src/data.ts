@@ -8,9 +8,9 @@ export const series: Serie[] = [
         5,
         "Set and filmed in Albuquerque, New Mexico, the series tells the story of Walter White, a struggling and depressed high school chemistry teacher who is diagnosed with lung cancer",
         "https://www.amc.com/shows/breaking-bad",
-        "https://i.imgur.com/GGje0vc.jpg"
-    ),
+        "https://m.media-amazon.com/images/M/MV5BYmQ4YWMxYjUtNjZmYi00MDdmLWJjOTUtYjc2OGQzZjEzMjVmXkEyXkFqcGdeQXVyMTMzNDExODE5._V1_FMjpg_UX1000_.jpg"
 
+    ),
     new Serie(
         2,
         "Orange Is the New Black",
@@ -18,29 +18,27 @@ export const series: Serie[] = [
         6,
         "The series begins revolving around Piper Chapman, a woman in her thirties living in New York City who is sentenced to 15 months in Litchfield Penitentiary",
         "https://www.netflix.com/co/title/70242311",
-        "https://i.imgur.com/EvKe48G.jpg"
-    ),
+        "https://m.media-amazon.com/images/M/MV5BN2ZlNjdiZWMtMGZmZC00ZjJjLThlMGQtMzNlNjEwMDc0ZTgzXkEyXkFqcGdeQXVyMTEyMjM2NDc2._V1_FMjpg_UX1000_.jpg"
 
+    ),
     new Serie(
         3,
         "Game of Thrones",
         "HBO",
         7,
-        "American fantasy drama",
+        "American fantasy drama set in the fictional continents of Westeros and Essos, following a civil war for the Iron Throne.",
         "https://www.hbo.com/game-of-thrones",
-        "https://i.imgur.com/TDCEV1S.jpg"
+        "https://m.media-amazon.com/images/M/MV5BN2IzYzBiOTQtNGZmMi00NDI5LTgxMzMtN2EzZjA1NjhlOGMxXkEyXkFqcGdeQXVyNjAwNDUxODI._V1_FMjpg_UX1000_.jpg"
     ),
-
     new Serie(
         4,
         "The Big Bang Theory",
         "CBS",
         12,
         "Leonard and Sheldon are brilliant physicists—geniuses in the laboratory but socially challenged everywhere else.",
-        "https://www.cbs.com/shows/big_bang_theory/about/",
-        "https://i.imgur.com/uAEpVWk.jpg"
+        "https://www.paramountplus.com/shows/the-big-bang-theory/",
+        "https://m.media-amazon.com/images/M/MV5BY2FmZTY5YTctZDQyYy00OGY3LTkwODAtZmQxYjIwZWRmOWZjXkEyXkFqcGdeQXVyMTkxNjUyNQ._V1_FMjpg_UX1000_.jpg"
     ),
-
     new Serie(
         5,
         "Sherlock",
@@ -48,9 +46,8 @@ export const series: Serie[] = [
         4,
         "Sherlock depicts consulting detective Sherlock Holmes solving various mysteries in modern-day London.",
         "https://www.bbc.co.uk/programmes/b018ttws",
-        "https://i.imgur.com/02B7qhj.jpg"
+        "https://m.media-amazon.com/images/M/MV5BMWY3NTljMjEtYzRiMi00NWM2LTkzNjItZTVmZjE0MTdjMjJhL2ltYWdlL2ltYWdlXkEyXkFqcGdeQXVyNTQ4NTc5OTU._V1_FMjpg_UX1000_.jpg"
     ),
-
     new Serie(
         6,
         "A Very English Scandal",
@@ -58,6 +55,6 @@ export const series: Serie[] = [
         2,
         "A Very English Scandal is a fact-based British television comedy-drama miniseries.",
         "https://www.bbc.co.uk/programmes/p065smy4",
-        "https://i.imgur.com/D4y3DrQ.jpg"
+        "https://m.media-amazon.com/images/M/MV5BMjMxMTQ3MzMtZGY3NS00MzE5LWI1NjEtMmZkZTBjZTgxNGQ5XkEyXkFqcGdeQXVyMDM2NDM2MQ._V1_FMjpg_UX1000_.jpg"
     )
 ];
